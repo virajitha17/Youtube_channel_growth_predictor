@@ -1,0 +1,7 @@
+google-api-python-client
+pandas
+tqdm
+python-dateutil
+isodate
+matplotlib
+scikit-learn
