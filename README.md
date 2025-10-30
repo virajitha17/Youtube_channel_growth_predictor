@@ -24,11 +24,9 @@ Build a visual dashboard with Streamlit for real-time predictions.
 ✅ Provides an interactive and visual dashboard
 
 🖥️ Tech Stack
-Category	                          Tools Used
-Programming	                        Python
-Machine Learning	                  Scikit-learn, Pandas, NumPy
-Visualization	                      Streamlit, Matplotlib
-Data Source	                        YouTube Data API v3
-Model Storage	                      Joblib
-Config Management	                  YAML
-IDE	                                Visual Studio Code
+ Python
+(Machine Learning)	                  Scikit-learn, Pandas, NumPy,
+(Visualization)                     Streamlit, Matplotlib,
+(Data Source)                        YouTube Data API v3,
+(Model Storage)                      Joblib,
+(Config Management)                  YAML
